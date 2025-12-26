@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Ash Cart – Online Shopping</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="header">
+  <div class="logo">ash<span>cart</span></div>
+  <input id="search" placeholder="Search Ash Cart">
+  <button onclick="openCart()">🛒 Cart</button>
+
+</header>
+
+<div class="layout">
+  <aside class="sidebar">
+    <h4>Categories</h4>
+    <p onclick="filterCategory('All')">All</p>
+    <p onclick="filterCategory('Electronics')">Electronics</p>
+    <p onclick="filterCategory('Fashion')">Fashion</p>
+  </aside>
+
+  <main id="product-list" class="products"></main>
+</div>
+
+<script src="js/data.js"></script>
+<script src="js/app.js"></script>
+<!-- SIDEBAR CART -->
+<div id="sidebarCart" class="sidebar-cart">
+  <div class="sidebar-header">
+    <h3>Your Cart</h3>
+    <span onclick="closeCart()">✖</span>
+  </div>
+
+  <div id="sidebar-items"></div>
+
+  <div class="sidebar-footer">
+    <p>Total: ₹<span id="sidebar-total">0</span></p>
+    <button onclick="goToCart()">Proceed to Checkout</button>
+  </div>
+</div>
+
+<script src="js/sidebar.js"></script>
+
+</body>
+</html>

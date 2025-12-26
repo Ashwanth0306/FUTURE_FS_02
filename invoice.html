@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Invoice | Ash Cart</title>
+</head>
+<body style="font-family:Arial;background:white;padding:30px">
+
+<h2>Ash Cart – Invoice</h2>
+<p id="date"></p>
+
+<table border="1" width="100%" cellpadding="8">
+<tr>
+  <th>Product</th>
+  <th>Price</th>
+</tr>
+<tbody id="rows"></tbody>
+</table>
+
+<h3>Total: ₹<span id="total"></span></h3>
+
+<button onclick="window.print()">Print Invoice</button>
+
+<script src="js/invoice.js"></script>
+</body>
+</html>

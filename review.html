@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Reviews | Ash Cart</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="header">
+  <div class="logo">ash<span>cart</span></div>
+</header>
+
+<div style="background:white;margin:20px;padding:20px;">
+  <h2 id="product-name"></h2>
+  <p id="avg-rating"></p>
+
+  <div id="review-list"></div>
+
+  <h3>Add a Review</h3>
+  <input id="user" placeholder="Your name"><br><br>
+  <select id="stars">
+    <option value="5">⭐⭐⭐⭐⭐</option>
+    <option value="4">⭐⭐⭐⭐</option>
+    <option value="3">⭐⭐⭐</option>
+    <option value="2">⭐⭐</option>
+    <option value="1">⭐</option>
+  </select><br><br>
+  <textarea id="text" placeholder="Write review"></textarea><br><br>
+  <button onclick="addReview()">Submit Review</button>
+</div>
+
+<script src="js/reviews.js"></script>
+</body>
+</html>
